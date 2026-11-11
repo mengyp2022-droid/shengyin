@@ -1,0 +1,185 @@
+{
+ "format_version": 1,
+ "base_model": {
+  "repo_id": "openbmb/VoxCPM2",
+  "revision": "32279effe8c19989596f05d353d1447f51d9e915"
+ },
+ "runtime": {
+  "repo": "https://github.com/tc-mb/llama.cpp-omni",
+  "commit": "873056743b74e1a4ce5dcf7290e2298428e214db",
+  "binary": "build/bin/voxcpm2-cli"
+ },
+ "voices": {
+  "male1": {
+   "label": "男1",
+   "voice_id": "male_personal",
+   "description": "男声（原来的个人声音），训练数据为 xunlian_dataset_20260930",
+   "release_tag": "male1",
+   "gguf": {
+    "250": {
+     "BaseLM-Q8_0": {
+      "asset": "male1-250-BaseLM-Q8_0.gguf",
+      "original_name": "VoxCPM2-BaseLM-Q8_0.gguf",
+      "bytes": 1727309920,
+      "sha256": "45e92192f362c300e5439debea3a514eae690a1f3c255620d49ff96752299cc8",
+      "local_source": "voxcpm_voice_250_mac_20261001/gguf/VoxCPM2-BaseLM-Q8_0.gguf"
+     },
+     "Acoustic-F16": {
+      "asset": "male1-250-Acoustic-F16.gguf",
+      "original_name": "VoxCPM2-Acoustic-F16.gguf",
+      "bytes": 1825096352,
+      "sha256": "3629b3618896930d5333409d77f6bacc3990cda2a03e75e7bc81d6948d58930b",
+      "local_source": "voxcpm_voice_250_mac_20261001/gguf/VoxCPM2-Acoustic-F16.gguf"
+     }
+    },
+    "750": {
+     "BaseLM-Q8_0": {
+      "asset": "male1-750-BaseLM-Q8_0.gguf",
+      "original_name": "VoxCPM2-BaseLM-Q8_0.gguf",
+      "bytes": 1727309920,
+      "sha256": "83c167fdfe41992ae5ed85c12569fefb762d5363aae072108b5bcae4bb6eb42b",
+      "local_source": "voxcpm_voice_750_mac_20261001/gguf/VoxCPM2-BaseLM-Q8_0.gguf"
+     },
+     "Acoustic-F16": {
+      "asset": "male1-750-Acoustic-F16.gguf",
+      "original_name": "VoxCPM2-Acoustic-F16.gguf",
+      "bytes": 1825096352,
+      "sha256": "8fc653ddb5b8cd6863e185abd68d2fb9ee6f84df4119a58e49ce17e28d0d3833",
+      "local_source": "voxcpm_voice_750_mac_20261001/gguf/VoxCPM2-Acoustic-F16.gguf"
+     }
+    }
+   },
+   "lora": {
+    "250": {
+     "asset": "male1-lora-250.safetensors",
+     "bytes": 72397184,
+     "sha256": "14c57615ed9391a26518d3fb2149925fd25767b38f958f24c9eda06e7815aa6b",
+     "config": "male1/lora/250/lora_config.json",
+     "local_source": "shengy-model-upload/models/250/lora_weights.safetensors"
+    },
+    "500": {
+     "asset": "male1-lora-500.safetensors",
+     "bytes": 72397184,
+     "sha256": "be93e7c7a8415a464694630a88d3778d5f3d233e1f56d955033fc8764d25e680",
+     "config": "male1/lora/500/lora_config.json",
+     "local_source": "shengy-model-upload/models/500/lora_weights.safetensors"
+    },
+    "750": {
+     "asset": "male1-lora-750.safetensors",
+     "bytes": 72397184,
+     "sha256": "e86b00d3038db60baf21dea561dad0747295132d1dadcfbb26baa856a1dd4830",
+     "config": "male1/lora/750/lora_config.json",
+     "local_source": "shengy-model-upload/models/750/lora_weights.safetensors"
+    }
+   },
+   "reference": {
+    "voice.wav": "male1/reference/voice.wav",
+    "transcript.txt": "male1/reference/transcript.txt"
+   }
+  },
+  "female1": {
+   "label": "女1",
+   "voice_id": "female_yan",
+   "description": "女声（阎视频女声）",
+   "release_tag": "female1",
+   "gguf": {
+    "250": {
+     "BaseLM-Q8_0": {
+      "asset": "female1-250-BaseLM-Q8_0.gguf",
+      "original_name": "VoxCPM2-BaseLM-Q8_0.gguf",
+      "bytes": 1727309920,
+      "sha256": "3779ef767fe1efd9272340c86eb5facd48b0725081a98405d13b25a4b325f5fe",
+      "local_source": "女声Q8模型_250步_20261102/female_yan/gguf/VoxCPM2-BaseLM-Q8_0.gguf"
+     },
+     "Acoustic-F16": {
+      "asset": "female1-250-Acoustic-F16.gguf",
+      "original_name": "VoxCPM2-Acoustic-F16.gguf",
+      "bytes": 1825096352,
+      "sha256": "7ab8e9f513841bef29d4d1e0dcdf21797d98d1d04eab1e5117805d5905164c63",
+      "local_source": "女声Q8模型_250步_20261102/female_yan/gguf/VoxCPM2-Acoustic-F16.gguf"
+     }
+    },
+    "750": {
+     "BaseLM-Q8_0": {
+      "asset": "female1-750-BaseLM-Q8_0.gguf",
+      "original_name": "VoxCPM2-BaseLM-Q8_0.gguf",
+      "bytes": 1727309920,
+      "sha256": "4543dec5bc05c25520ae44adef0d729d2f6b2e6f665a3442c9016b27c7e592b7",
+      "local_source": "女声Q8模型_750步_20261016/female_yan/gguf/VoxCPM2-BaseLM-Q8_0.gguf"
+     },
+     "Acoustic-F16": {
+      "asset": "female1-750-Acoustic-F16.gguf",
+      "original_name": "VoxCPM2-Acoustic-F16.gguf",
+      "bytes": 1825096352,
+      "sha256": "37fc6a88548147cc5fdf99b6041542803d50637a6e462f29230c3bbe987c7f2e",
+      "local_source": "女声Q8模型_750步_20261016/female_yan/gguf/VoxCPM2-Acoustic-F16.gguf"
+     }
+    }
+   },
+   "lora": {
+    "250": {
+     "asset": "female1-lora-250.safetensors",
+     "bytes": 72397184,
+     "sha256": "04578cc96d72de5206f703575aa639cfc2300f3a10cc9a6273354e7d542ad2aa",
+     "config": "female1/lora/250/lora_config.json",
+     "local_source": "阎视频/训练结果_250步_750步_20261015/模型/250步/lora_weights.safetensors"
+    },
+    "750": {
+     "asset": "female1-lora-750.safetensors",
+     "bytes": 72397184,
+     "sha256": "08288636d36a4294e99c05792749d359a76cd6cae88f43de497b865a8d35d655",
+     "config": "female1/lora/750/lora_config.json",
+     "local_source": "阎视频/训练结果_250步_750步_20261015/模型/750步/lora_weights.safetensors"
+    }
+   },
+   "reference": {
+    "参考音频.wav": "female1/reference/参考音频.wav",
+    "参考文本.json": "female1/reference/参考文本.json"
+   }
+  },
+  "female2": {
+   "label": "女2",
+   "voice_id": "female_2",
+   "description": "女声二（本机已删除，仅保留在本仓库）",
+   "release_tag": "female2",
+   "gguf": {
+    "750": {
+     "BaseLM-Q8_0": {
+      "asset": "female2-750-BaseLM-Q8_0.gguf",
+      "original_name": "VoxCPM2-BaseLM-Q8_0.gguf",
+      "bytes": 1727309920,
+      "sha256": "4157e4373cf8a06c421b41c9724c568ec3b7bfe50c36ab06f7fc6fd02f228e65",
+      "local_source": "女声Q8模型_750步_20261016/female_2/gguf/VoxCPM2-BaseLM-Q8_0.gguf"
+     },
+     "Acoustic-F16": {
+      "asset": "female2-750-Acoustic-F16.gguf",
+      "original_name": "VoxCPM2-Acoustic-F16.gguf",
+      "bytes": 1825096352,
+      "sha256": "247a1281c4bf9b9ff980c8f642fd0097edb2900a1b2861d5feba4fa51c598c9b",
+      "local_source": "女声Q8模型_750步_20261016/female_2/gguf/VoxCPM2-Acoustic-F16.gguf"
+     }
+    }
+   },
+   "lora": {
+    "250": {
+     "asset": "female2-lora-250.safetensors",
+     "bytes": 72397184,
+     "sha256": "1683305b92ee8d65312232613b40f29a06f13d6b8f26bbce1a580e5b592b4db9",
+     "config": "female2/lora/250/lora_config.json",
+     "local_source": "女2/训练结果_250步_750步_20261016/模型/250步/lora_weights.safetensors"
+    },
+    "750": {
+     "asset": "female2-lora-750.safetensors",
+     "bytes": 72397184,
+     "sha256": "06d31957e84f2b3ad93e4f521e633d0b323ea344dcf7f0a0c4dd6713a5f75ccb",
+     "config": "female2/lora/750/lora_config.json",
+     "local_source": "女2/训练结果_250步_750步_20261016/模型/750步/lora_weights.safetensors"
+    }
+   },
+   "reference": {
+    "reference.wav": "female2/reference/reference.wav",
+    "reference.json": "female2/reference/reference.json"
+   }
+  }
+ }
+}

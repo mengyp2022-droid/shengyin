@@ -1,0 +1,13 @@
+{
+  "id": "female2_source_02_0131",
+  "audio": "clips/female2_source_02_0131.wav",
+  "text": "有一个人能够让他不用自我保护这当然没有问题在理想的环境中两个人相爱当然会比一个人苦苦支撑来的幸福",
+  "audio_sha256": "e21e11d17c5b828c61c49ef227e0cfa1f39f4d697de1ca18c7951393cb16e87e",
+  "duration": 8.04,
+  "source_id": "female2_source_02",
+  "source_sha256": "f41000f4350ea788f8d10a345fce3dd29fcabbbc673d49ddf652515afea6505e",
+  "speaker_id": "female_2",
+  "split": "train",
+  "human_listened": false,
+  "selection": "maximum ASR agreement then nearest 8s among 6–12s train candidates; machine selection, not listened"
+}
